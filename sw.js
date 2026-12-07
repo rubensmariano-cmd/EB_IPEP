@@ -1,4 +1,4 @@
-const CACHE = "ebipep-licoes-v13";
+const CACHE = "ebipep-licoes-v17";
 
 self.addEventListener("install", function (event) {
   self.skipWaiting();
